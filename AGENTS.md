@@ -188,3 +188,12 @@ How any agent works here, step by step: `docs/agents/workflow.md`. It is the pat
 
 JoneBet is three repos and one pipeline. This dashboard reads every number it displays from the API (`jonebet-api`) and shows the live snapshot published by the scanner; it computes no picks and no metrics of its own.
 
+<!-- HARNESS:BEGIN -->
+## Harness
+
+- Before committing or pushing, run `./scripts/verify.sh` — no exceptions and no asking for confirmation. If it fails, fix and repeat; after three attempts without green, stop and ask for guidance.
+- To read a failure and the smoke flow: `docs/agents/verification.md`.
+- Editing code: read `CODING_STANDARDS.md`; architecture or a new module: `docs/agents/architecture.md`; reusing something: `docs/agents/reuse.md`; a repeated task: the recipe in `docs/agents/recipes/`; a review: `REVIEW.md`.
+- Changing the verification mechanisms (the command, `REVIEW.md` and the workflows) requires explicit authorisation.
+<!-- HARNESS:END -->
+
