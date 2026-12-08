@@ -184,8 +184,3 @@ Single context: this repo's `GLOSSARY.md` plus `docs/adr/`. Cross-repo relations
 
 JoneBet is three repos and one pipeline. This dashboard reads every number it displays from the API (`jonebet-api`) and shows the live snapshot published by the scanner; it computes no picks and no metrics of its own.
 
-<!-- POCOCK-GATES:BEGIN -->
-## Pocock gates
-
-O trabalho segue as skills do Pocock com gates humanos. `/gate` é o único jeito de avançar fase; depois do grill, não ofereça implementação — mostre a fase e o comando. Push só quando o jone pedir no turno. Detalhes na skill `pocock-gates`.
-<!-- POCOCK-GATES:END -->
