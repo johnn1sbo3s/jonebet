@@ -180,6 +180,10 @@ Default five canonical roles used as-is. See `docs/agents/triage-labels.md`.
 
 Single context: this repo's `GLOSSARY.md` plus `docs/adr/`. Cross-repo relationships are summarised in the section above. See `docs/agents/domain.md`.
 
+### Workflow
+
+How any agent works here, step by step: `docs/agents/workflow.md`. It is the path for agents, not a human command list — open, grill, record decisions, prototype, spec, tickets, implement, verify, deliver.
+
 ## Project relationships
 
 JoneBet is three repos and one pipeline. This dashboard reads every number it displays from the API (`jonebet-api`) and shows the live snapshot published by the scanner; it computes no picks and no metrics of its own.
