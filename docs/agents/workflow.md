@@ -53,11 +53,15 @@ what is missing without installing a gate.
 
 ## 2. Grill and domain modelling
 
-- Use the `grilling` and `domain-modeling` skills together, in the same turn as the opening.
-- Answer what the code, the documentation, the agent docs and the memory answer. Only escalate to the
-  jone what changes business or is critical risk, in one closed round, with options and a recommendation.
-- You may hand the interview to a fresh-context worker: the worker asks the orchestrator, who answers
-  and escalates; the worker leaves a `grill-report.md` and the orchestrator writes the artefacts.
+- Use the `grilling` and `domain-modeling` skills together, in the same turn as the opening, before
+  the spec, tickets and final decisions. Research to answer the grill does not replace it.
+- In orchestrator mode, always delegate the interview to an Orca worker; do not run the grill
+  yourself. The worker reads the skills and asks the orchestrator via `ask`, never the jone. Without
+  a worker, stop and report the blocker.
+- The orchestrator answers what the code, the documentation, the agent docs and the memory answer.
+  Only escalate to the jone what changes business or is critical risk, in one closed round, with
+  options and a recommendation.
+- The worker leaves a `grill-report.md`; the orchestrator writes the final artefacts.
 - The domain is thin and lives in three places: `GLOSSARY.md`, `docs/adr/` and the API contract. Read
   the glossary before naming anything, and surface an ADR conflict instead of silently overriding it.
 - The interview ends with one question alone: the branch name, with an English suggestion.
