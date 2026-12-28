@@ -46,10 +46,10 @@ what is missing without installing a gate.
   files use: `**Mode:** feature`, `**Spec:** pending`, `**Tickets:** pending`, `**Started:** <date>`.
 - The slug may be born in Portuguese; the branch name is English and is decided at the end of the grill.
 - What the jone already decided before the grill enters `decisions.md` as D-1, D-2, with owner and source.
-- Raw issues captured in `.scratch/triage/` with `Status: needs-triage` are material for opening an
-  initiative; they are not an open work item until triaged.
+- Raw issues captured as loose tickets in `.scratch/issues/ISS-NNN-<slug>.md` with `Status: needs-triage`
+  are material for opening an initiative; they are not an open work item until triaged.
 - The tracker is local markdown, tracked in git: one directory per feature, one file per ticket under
-  `issues/`, status as the bold `**Status:**` line. Conventions in `docs/agents/issue-tracker.md`.
+  `issues/`, status as the plain `Status:` line. Conventions in `docs/agents/issue-tracker.md`.
 
 ## 2. Grill and domain modelling
 
@@ -97,8 +97,9 @@ what is missing without installing a gate.
 ## 6. Tickets
 
 - One file per ticket at `issues/NN-<slug>.md`, numbered from `01`, never a single combined tickets file.
-- Vertical slices, with explicit dependencies and `**Status:** ready-for-agent`.
+- Vertical slices, with explicit dependencies and `Status: ready-for-agent`.
 - Finished work keeps its file with `Status: done`; there is no `done/` folder.
+- When the owner asks to “create a ticket for that”, the orchestrator decides from context without asking: an initiative it clearly belongs to → `.scratch/<initiative>/issues/NN-<slug>.md` with `Initiative:` and `Spec:` pointing to the initiative's `spec.md`; otherwise a loose ticket in `.scratch/issues/ISS-NNN-<slug>.md` with `Status: needs-triage`, `Type:`, and empty `Initiative:`. When reasonably unsure, create the loose ticket and never invent an initiative. Say where it was created; only ask if two plausible initiatives would change the work. Use `Status:` without bold; full rules in `docs/agents/issue-tracker.md`.
 - Show the tickets and ask for the go-ahead; only after the yes write `**Tickets:** approved · YYYY-MM-DD`.
 
 ## 7. Branch and delivery plan
